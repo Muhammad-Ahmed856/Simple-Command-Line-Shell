@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Editor directories
+.vscode/
+.idea/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# OS files
+.DS_Store
+
+# Logs and runtime files
+errors.log
+
+# Shell history & config
+.pyshell_history
+.pyshellrc
+
+# dotenv
+.env
+
+# Byte-compiled / other
+pip-log.txt
